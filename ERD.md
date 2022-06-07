@@ -13,4 +13,4 @@
 <br>
 
 # **ERD**
-![ERD 그림](https://github.com/f-lab-edu/resell-platform/blob/prototype-functionDefine-ERD_Design-README&WIKI-update/wiki_images/erd/resell_platform_erd.png?raw=true)
+![ERD 그림](https://user-images.githubusercontent.com/50356726/172335414-37fd720c-b86a-4cc3-a1eb-a14294bbef15.png)
