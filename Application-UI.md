@@ -6,10 +6,10 @@
 ## **Detail**
 [Web Test URL](https://ovenapp.io/view/M7qfZx9cNqzaNIbZ1sgdSu9orWBK6Ele/VhRrz)
 ## **사용자 화면 구상도**
-![사용자UI 프로토타입1](https://github.com/f-lab-edu/resell-platform/blob/prototype-functionDefine-ERD_Design-README&WIKI-update/wiki_images/prototype/prototype1-10.jpg?raw=true)
-![사용자UI 프로토타입2](https://github.com/f-lab-edu/resell-platform/blob/prototype-functionDefine-ERD_Design-README&WIKI-update/wiki_images/prototype/prototype11-23.jpg?raw=true)
+![사용자UI 프로토타입1](https://user-images.githubusercontent.com/50356726/172335002-ef160ed7-6e09-4129-a9ab-d7e52c35db44.png)
+![사용자UI 프로토타입2](https://user-images.githubusercontent.com/50356726/172335143-1864402a-d421-49d6-870e-df43747b7eda.png)
 
 <br>
 
 ## **관리자 화면 구상도**
-![관리자UI 프로토타입](https://github.com/f-lab-edu/resell-platform/blob/prototype-functionDefine-ERD_Design-README&WIKI-update/wiki_images/prototype/prototype_ADMIN.jpg?raw=true)
+![관리자UI 프로토타입](https://user-images.githubusercontent.com/50356726/172335222-00605ea1-9456-4a63-b3b2-7f308af0f31e.png)
