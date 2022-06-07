@@ -12,4 +12,4 @@
 <br>
 
 ## **관리자 화면 구상도**
-![관리자UI 프로토타입](https://github.com/f-lab-edu/resell-platform/blob/prototype-functionDefine-ERD_Design-README&WIKI-update/wiki_images/prototype/prototype_ADMIN.jpg?raw=true)
+![관리자UI 프로토타입](https://github.com/f-lab-edu/resell-platform/blob/prototype-functionDefine-ERD_Design-README&WIKI-update/wiki_images/erd/resell_platform_erd.png?raw=true)
