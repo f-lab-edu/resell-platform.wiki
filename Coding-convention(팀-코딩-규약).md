@@ -7,13 +7,41 @@
 
 **구성 방식**: 편의를 위해 Layer architecture를 사용한 애플리케이션의 패키지 구조를 그대로 활용.
 
+**작성 규칙**
+1. 규약이 적용될 클래스의 Layer architecture 상 **최상위 폴더(Controller, Service 등)** 에 작성 
+2. 모든 규약은 **1,2,3 번호 순**으로 매긴다. 중간 점을 활용하는 것 보다 **숫자가 소통하기 좋기 때문**.
+
 <br>
 
 # Grammer
+
+<br>
+
 # Common
+
+<br>
+
 # Controller
+
+<br>
+
 # Service
+1. 비밀번호 암호화는 서비스 레이어에서 진행한다. 암호화는 비즈니스 로직이기 때문.
+
+<br>
+
 # Repository
+
+<br>
+
 # Domain
+
+<br>
+
 # Resources
+
+<br>
+
 # Test
+
+<br>
