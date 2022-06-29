@@ -5,16 +5,15 @@
 
 **WHY WIKI**: Notion 등 여러 방식이 있지만, **학습을 위한 프로젝트**이기 때문에 프로젝트 관련 문서를 **Github에 전부 모아 놓는 것이 좋다**고 판단하여 WIKI에 작성.
 
-**목차 구성 방식**: 편의를 위해 Layer architecture를 사용한 애플리케이션의 패키지 구조를 그대로 활용.
+**구성 방식**: 편의를 위해 Layer architecture를 사용한 애플리케이션의 패키지 구조를 그대로 활용.
 
 <br>
 
-# 목차
-- Grammer
-- Common
-- Controller
-- Service
-- Repository
-- Domain
-- Resources
-- Test
+# Grammer
+# Common
+# Controller
+# Service
+# Repository
+# Domain
+# Resources
+# Test
