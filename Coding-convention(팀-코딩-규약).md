@@ -18,9 +18,7 @@
 <br>
 
 # Common
-1. 모든 응답 데이터는 ThreadLocalStandardResponseBucketHolder에 저장.
-    - StandardResponseConvertFilter가 Holder 내에 있는 StandardResponse를 http body에 삽입함.
-    - Filter는 응답 데이터를 최종적으로 http body에 넣어주기 때문에 Order(1)을 유지해야함.
+
 <br>
 
 # Controller
