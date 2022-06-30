@@ -18,6 +18,17 @@
 <br>
 
 # Common
+1. JWT
+    1. (client -> server: Access token 전달) & (client -> server: Refresh token 전달)
+        1. 헤더 사용: Authorization: Bearer (token_type) (token)
+    2. server -> client: Access token 만료 오류 전달
+    3. server -> client: Refresh token 만료 오류 전달
+        1. 헤더 사용:  https://www.rfc-editor.org/rfc/rfc6750#section-3
+        2. realm 사용x, error 필수, error_description 필수
+    4. server -> client: 새로운 Access token, 새로운 Refresh token 전달
+        1. https://www.rfc-editor.org/rfc/rfc6749#section-5.1
+        2. expires_in 필수, refresh_token 필수, scope 사용x
+
 
 <br>
 
