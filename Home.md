@@ -22,14 +22,14 @@
 </tr>
 <tr>
 <td align="center">
-<a href="https://github.com/jvnlee">제이(이현준)</a> <br> <a href="https://github.com/jvnlee">👨‍💻</a>
+<a href="https://github.com/jvnlee">앤디(이현준)</a> <br> <a href="https://github.com/jvnlee">👨‍💻</a>
 </td>
 <td align="center">
 <a href="https://github.com/michaelkimm">갈레(김민석)</a> <br> <a href="https://github.com/michaelkimm">👨‍💻</a>
 </td>
 </tr>
 <tr>
-<td align="center"><a href="www.google.com">제이 블로그</a></td>
+<td align="center"><a href="www.google.com">앤디 블로그</a></td>
 <td align="center"><a href="https://ujkim-game.tistory.com/" rel="nofollow">갈레 블로그</a></td>
 </tr>
 </tbody>
