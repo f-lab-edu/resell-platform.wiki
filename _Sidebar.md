@@ -1,9 +1,9 @@
 # Home
 
 # 기술적 Issue
-- [기술 선택 과정](https://github.com/f-lab-edu/resell-platform/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-Issue#%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D-%EA%B3%BC%EC%A0%95)
-- [해결한 이슈](https://github.com/f-lab-edu/resell-platform/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-Issue#%ED%95%B4%EA%B2%B0%ED%95%9C-%EC%9D%B4%EC%8A%88)
-- [Small 이슈](https://github.com/f-lab-edu/resell-platform/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-Issue#small-%EC%9D%B4%EC%8A%88)
+- [기술 선택 과정](https://github.com/f-lab-edu/resell-platform/wiki/기술적-Issue#기술-선택-과정)
+- [해결한 이슈](https://github.com/f-lab-edu/resell-platform/wiki/기술적-Issue#해결한-이슈)
+- [Small 이슈](https://github.com/f-lab-edu/resell-platform/wiki/기술적-Issue#small-이슈)
 
 # 설계 결과
 - [Application UI](https://github.com/f-lab-edu/resell-platform/wiki/%EC%84%A4%EA%B3%84-%EA%B2%B0%EA%B3%BC#application-ui)
