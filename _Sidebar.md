@@ -18,4 +18,5 @@
 - [PR](https://github.com/f-lab-edu/resell-platform/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98#pr)
 - [브랜치](https://github.com/f-lab-edu/resell-platform/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98#%EB%B8%8C%EB%9E%9C%EC%B9%98)
 - [프로젝트 관리](https://github.com/f-lab-edu/resell-platform/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B4%80%EB%A6%AC)
+- [테스트](https://github.com/f-lab-edu/resell-platform/wiki/팀-컨벤션#테스트)
 - [프로젝트 내 구현 규칙](https://github.com/f-lab-edu/resell-platform/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%82%B4-%EA%B5%AC%ED%98%84-%EA%B7%9C%EC%B9%99)
