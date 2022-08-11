@@ -32,7 +32,9 @@
 
 # Small 이슈
 
-🥜[Prototype Bean과 MockBean을 이용한 ThreadLocal의 단위 테스트 구축](https://www.notion.so/Prototype-Bean-MockBean-ThreadLocal-a70c268494d24986a99e8cebdabdfbfa)
+🥜[프레임워크에 종속된 static 메소드 유닛 테스트(1)](https://www.notion.so/Prototype-Bean-MockBean-ThreadLocal-a70c268494d24986a99e8cebdabdfbfa)
+
+🥜[프레임워크에 종속된 static 메소드 유닛 테스트(2)](https://www.notion.so/static-2-86ceea7aed19461c92155fce18b3c956)
 
 ⚠️[@Transactional과 @Cacheable 호환 문제 해결](https://www.notion.so/Transactional-Cacheable-Redis-85cd6cbdb9b74f43bbb376b4df5883a1)
 
