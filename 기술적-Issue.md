@@ -6,6 +6,12 @@
 
 # 기술 선택 과정
 
+🔑[[보안] Github action secrets, AWS SecretsManager 비교](https://www.notion.so/Github-action-secrets-AWS-SecretsManager-b0b1cd69e6ed463c91fbaef020154d71)
+
+❓[[CD] Docker-hub, AWS ECR, AWS S3 비교](https://www.notion.so/552ca770577d4c8aa3f0d7eacc53686a)
+
+🗳️[[CI,CD] 젠킨스, Github Action 비교](https://www.notion.so/CI-CD-Github-Action-48925eb72a75429a99edcfcbc3534497)
+
 🔐[사용자의 UX를 고려한 로그인(JWT, 세션, 쿠키) 보안 전략 수립 및 구현](https://ujkim-game.tistory.com/74)
 
 🤐[브루트포스 공격 특성을 고려한 비밀번호 해싱 알고리즘 선정 및 Spring 적용](https://ujkim-game.tistory.com/67)
@@ -17,6 +23,8 @@
 <br>
 
 # 해결한 이슈
+
+🧰[[유지 보수 및 안정성을 고려한 보안 프로퍼티 파일 주입 with AWS SecretsManager, Spring](https://ujkim-game.tistory.com/85)
 
 🗒️[유스케이스 기반 통합테스트 작성](https://www.notion.so/cbc35a5e03db4b8dbd7cb3c102f4be32)
 
@@ -37,5 +45,7 @@
 🥜[프레임워크에 종속된 static 메소드 유닛 테스트(2)](https://www.notion.so/static-2-86ceea7aed19461c92155fce18b3c956)
 
 ⚠️[@Transactional과 @Cacheable 호환 문제 해결](https://www.notion.so/Transactional-Cacheable-Redis-85cd6cbdb9b74f43bbb376b4df5883a1)
+
+🪟[Filter를 사용하여 반복되는 응답 로직 제거 (feat.StandardResponse)](https://ujkim-game.tistory.com/72)
 
 <br>
